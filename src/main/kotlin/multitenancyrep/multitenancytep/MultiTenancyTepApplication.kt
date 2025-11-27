@@ -17,7 +17,7 @@ fun main(args: Array<String>) {
     runApplication<MultiTenancyTepApplication>(*args)
 }
 
-
+// switch to spring 3.x.x and the compilation error will disappear
 @Component
 class NotCompilingClass(
     @Value($$"${firstIssuer:issuer1}") val issuer1: String,
